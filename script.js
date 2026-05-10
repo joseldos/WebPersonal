@@ -5,6 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const savedTheme = localStorage.getItem('theme');
     const prefersDarkScheme = window.matchMedia('(prefers-color-scheme: dark)').matches;
     
+    
     if (savedTheme) {
         body.setAttribute('data-theme', savedTheme);
     } else if (!prefersDarkScheme) {
