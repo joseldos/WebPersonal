@@ -257,6 +257,10 @@ body {
   font-size: 0.9rem;
   color: var(--text-secondary);
 }
+.project-card-link{
+  text-decoration: none;
+  
+}
 
 @media (max-width: 1024px) {
   .portfolio-grid {

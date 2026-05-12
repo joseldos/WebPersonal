@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infraestructura Self-Hosted - jldos.com</title>
+    <link rel="icon" type="image/png" href="../../assets/img/jldos_ico.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="../../index.html" class="logo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+                jldos.com
+            </a>
+            <a href="../../index.html" class="back-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                <span>Volver al portfolio</span>
+            </a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                        <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                        <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                        <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                    </svg>
+                </div>
+                <h1>Más allá del desarrollo de software</h1>
+                <p>Mantengo mi propio ecosistema de servicios autogestionados. He transformado hardware convencional en un nodo de infraestructura robusto que aloja mis proyectos, garantiza mi privacidad y despliega modelos de inteligencia artificial local.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="specs-section">
+        <div class="container">
+            <h2 class="section-title">Especificaciones del Sistema</h2>
+            <table class="specs-table">
+                <tr>
+                    <th>Componente</th>
+                    <th>Detalle</th>
+                </tr>
+                <tr>
+                    <th>Sistema Operativo</th>
+                    <td>Ubuntu Server 26.04 LTS</td>
+                </tr>
+                <tr>
+                    <th>Orquestación</th>
+                    <td>Docker & Docker Compose</td>
+                </tr>
+                <tr>
+                    <th>Seguridad</th>
+                    <td>WireGuard VPN & Firewall UFW</td>
+                </tr>
+                <tr>
+                    <th>Hardware</th>
+                    <td>Portátil Optimizado (Low Power Mode)</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section class="services-section">
+        <div class="container">
+            <h2 class="section-title">Servicios Principales</h2>
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Privacidad: Pi-hole</h3>
+                    <p>Implementado como DNS sinkhole a nivel de red para bloquear anuncios y telemetría no deseada en todos los dispositivos de mi hogar.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 6v6l4 2"></path>
+                        </svg>
+                    </div>
+                    <h3>IA Local: Llama 3.1</h3>
+                    <p>Despliegue de Llama 3.1 mediante Ollama, permitiéndome integrar un modelo de lenguaje avanzado en mis flujos de trabajo de programación sin depender de APIs externas.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                            <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                            <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                            <line x1="12" y1="20" x2="12.01" y2="20"></line>
+                        </svg>
+                    </div>
+                    <h3>Acceso Seguro: WireGuard VPN</h3>
+                    <p>Configuración de un túnel cifrado punto a punto para acceder de forma segura a mis servicios locales y gestionar el servidor desde cualquier lugar.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Gestión de Tráfico: Nginx Proxy Manager</h3>
+                    <p>Administración de certificados SSL y redirección de dominios (como jldos.com) hacia los contenedores correspondientes.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="philosophy-section">
+        <div class="container">
+            <div class="philosophy-content">
+                <h2>Filosofía del Proyecto: "Infrastructure as Code"</h2>
+                <p>Utilizo contenedores Docker para asegurar que cada servicio sea portable y fácil de actualizar. Mi configuración de red está diseñada bajo el principio de Zero Trust, donde la VPN de WireGuard actúa como la única puerta de entrada a la administración del sistema, manteniendo los puertos críticos cerrados al internet público.</p>
+            </div>
+
+            <div class="code-block">
+                <h3>Fragmento de Configuración (Docker Compose)</h3>
+                <pre><code><span class="keyword">services</span>:
+  <span class="property">pihole</span>:
+    <span class="property">container_name</span>: <span class="string">pihole</span>
+    <span class="property">image</span>: <span class="string">pihole/pihole:latest</span>
+    <span class="property">environment</span>:
+      <span class="property">TZ</span>: <span class="string">'Europe/Madrid'</span>
+    <span class="property">networks</span>:
+      - <span class="property">home_network</span>
+
+  <span class="property">ollama</span>:
+    <span class="property">image</span>: <span class="string">ollama/ollama</span>
+    <span class="property">volumes</span>:
+      - <span class="property">ollama_data</span>:/root/.ollama
+    <span class="property">ports</span>:
+      - <span class="string">"11434:11434"</span>
+
+<span class="comment"># Más servicios...</span></code></pre>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="social-links">
+                <a href="https://github.com/joseldos" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/jldos/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+                <a href="mailto:joseluisdosramos@email.com" class="social-link" aria-label="Email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                </a>
+            </div>
+            <p class="copyright">© 2026 José Luis dos Ramos. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
